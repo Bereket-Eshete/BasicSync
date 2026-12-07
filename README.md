@@ -5,6 +5,9 @@ syncing Obsidian vaults with Syncthing. Choose each vault separately with the
 Android folder picker. The app can sync multiple vaults and does not request
 All files access.
 
+**Modified November 26, 2026.** This fork removes broad storage access and
+limits syncing to folders selected through Android’s folder picker.
+
 On your PC, share a Syncthing folder with the phone. In Vault Sync, open
 **Manage vaults and devices**, accept the shared folder, and use the folder button to choose a dedicated
 directory such as `Documents/Notes`. Open that directory as a vault in Obsidian.
